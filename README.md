@@ -1,8 +1,7 @@
 # ERUX Astrology & Ephemeris MCP Server
 
-[![smithery badge](https://smithery.ai/badge/akash-agl92/erux_mcp)](https://smithery.ai/servers/akash-agl92/erux_mcp)
 [![MCPRush](https://img.shields.io/badge/MCPRush-Listed-blueviolet)](https://mcprush.com/akashagl92/erux-astrology-ephemeris-engine-mcp)
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.akashagl92%2Ferux--astrology-blue?logo=github)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/2.0.2)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.akashagl92%2Ferux--astrology-blue?logo=github)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20SSE-success)](#quickstart)
 [![Version](https://img.shields.io/badge/Version-2.0.2-brightgreen)](#)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cykwmxQ3K)
@@ -10,7 +9,7 @@
 
 The official **Model Context Protocol (MCP)** server for [ERUX](https://erux.ai) — the high-precision astronomical ephemeris and dual-zodiac astrology intelligence engine.
 
-Connect **Claude Desktop**, **Cursor**, **Windsurf**, **Open-WebUI**, **LibreChat**, or autonomous agent frameworks directly to deterministic astrological calculations without compiling C ephemeris libraries or running local Python background processes.
+Connect **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **Open-WebUI**, **LibreChat**, or autonomous agent frameworks directly to deterministic astrological calculations without compiling C ephemeris libraries or running local Python background processes.
 
 ---
 
@@ -32,8 +31,8 @@ ERUX provides **1:1 command parity** across its MCP server, web application, and
 
 | Platform | Channel / Access | Features |
 | :--- | :--- | :--- |
-| **MCP Server** | `https://api.erux.ai/mcp` | Direct integration for Claude, Cursor, Windsurf, Open-WebUI, and AI Agents |
-| **Smithery** | [View on Smithery](https://smithery.ai/servers/akash-agl92/erux_mcp) | 1-Click CLI installer (`npx -y @smithery/cli run @akash-agl92/erux_mcp --client claude`) |
+| **MCP Server** | `https://api.erux.ai/mcp` | Direct integration for Claude, Claude Code, Cursor, Windsurf, Open-WebUI, and AI Agents |
+| **Official MCP Registry** | [View on MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest) | Official global Model Context Protocol registry manifest (`io.github.akashagl92/erux-astrology`) |
 | **MCPRush** | [View on MCPRush](https://mcprush.com/akashagl92/erux-astrology-ephemeris-engine-mcp) | Curated global MCP directory listing with direct client configurations |
 | **Discord Bot** | [Add to Discord Server](https://discord.com/oauth2/authorize?client_id=1532467179491164183) | Interactive slash commands: `/chart`, `/horoscope`, `/dasha`, `/yogas`, `/ask` |
 | **Discord Community** | [Join Community](https://discord.gg/cykwmxQ3K) | Astrologer community discussions, release updates, and developer support |
@@ -118,11 +117,11 @@ Navigate to **Admin Panel > Settings > Tools / MCP** and register the remote SSE
 
 ---
 
-### 5. Smithery CLI (Automated 1-Click Install)
-To automatically configure and connect ERUX to Claude Desktop using [Smithery](https://smithery.ai/servers/akash-agl92/erux_mcp):
+### 5. Claude Code CLI (Direct Vendor HTTP)
+Register ERUX directly in Claude Code with zero third-party proxy dependencies:
 
 ```bash
-npx -y @smithery/cli run @akash-agl92/erux_mcp --client claude
+claude mcp add --transport http erux https://api.erux.ai/mcp
 ```
 
 ---
@@ -241,7 +240,7 @@ Ask your MCP-connected model:
 - **Developer MCP Documentation**: [https://erux.ai/developers/mcp](https://erux.ai/developers/mcp)
 - **Discord Bot**: [Invite Bot](https://discord.com/oauth2/authorize?client_id=1532467179491164183)
 - **Community Discord**: [Join Community](https://discord.gg/cykwmxQ3K)
-- **Official MCP Registry**: [Registry Link](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/2.0.2)
+- **Official MCP Registry**: [Registry Link](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
 
 ---
 
