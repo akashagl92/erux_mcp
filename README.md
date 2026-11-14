@@ -1,15 +1,16 @@
 # ERUX Astrology & Ephemeris MCP Server
 
 [![MCPRush](https://img.shields.io/badge/MCPRush-Listed-blueviolet)](https://mcprush.com/akashagl92/erux-astrology-ephemeris-engine-mcp)
+[![Glama](https://img.shields.io/badge/Glama-MCP%20Connector-10b981)](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.akashagl92%2Ferux--astrology-blue?logo=github)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
-[![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20SSE-success)](#quickstart)
-[![Version](https://img.shields.io/badge/Version-2.0.2-brightgreen)](#)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/cykwmxQ3K)
+[![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20SSE-success)](#quickstart-adding-to-your-mcp-client)
+[![Version](https://img.shields.io/badge/Version-2.0.3-brightgreen)](#)
+[![Discord](https://img.shields.io/badge/Discord-%23dev--chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/sP4sHzRjT)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 The official **Model Context Protocol (MCP)** server for [ERUX](https://erux.ai) — the high-precision astronomical ephemeris and dual-zodiac astrology intelligence engine.
 
-Connect **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **Open-WebUI**, **LibreChat**, or autonomous agent frameworks directly to deterministic astrological calculations without compiling C ephemeris libraries or running local Python background processes.
+Connect **Google Gemini**, **ChatGPT**, **Claude.ai**, **Perplexity**, **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **Open-WebUI**, **LibreChat**, or autonomous agent frameworks directly to deterministic astrological calculations without compiling C ephemeris libraries or running local Python background processes.
 
 ---
 
@@ -25,32 +26,48 @@ Connect **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **Open-We
 
 ---
 
-## Omnichannel Bot Ecosystem & Community
+## MCP Endpoints, Registries & Direct Setup Links
 
-ERUX provides **1:1 command parity** across its MCP server, web application, and chat integrations:
-
-| Platform | Channel / Access | Features |
+| Resource | Endpoint / Direct Link | Purpose |
 | :--- | :--- | :--- |
-| **MCP Server** | `https://api.erux.ai/mcp` | Direct integration for Claude, Claude Code, Cursor, Windsurf, Open-WebUI, and AI Agents |
-| **Official MCP Registry** | [View on MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest) | Official global Model Context Protocol registry manifest (`io.github.akashagl92/erux-astrology`) |
-| **MCPRush** | [View on MCPRush](https://mcprush.com/akashagl92/erux-astrology-ephemeris-engine-mcp) | Curated global MCP directory listing with direct client configurations |
-| **Discord Bot** | [Add to Discord Server](https://discord.com/oauth2/authorize?client_id=1532467179491164183) | Interactive slash commands: `/chart`, `/horoscope`, `/dasha`, `/yogas`, `/ask` |
-| **Discord Community** | [Join Community](https://discord.gg/cykwmxQ3K) | Astrologer community discussions, release updates, and developer support |
-| **ChatGPT** | OpenAI Plugin (In Review) | Direct conversational astrological chart synthesis, Vimshottari Dasha, and transits |
-| **WhatsApp** | [Chat on WhatsApp](https://wa.me/message/eruxai) | Instant natal chart wheels, daily hora schedules, and conversational transit Q&A |
-| **Instagram** | [@eruxaistro](https://instagram.com/eruxaistro) | Direct message astrological consultations, transit alerts, and visual chart cards |
-| **Messenger** | [m.me/eruxai](https://m.me/eruxai) | Omnichannel Facebook Messenger bot with 1:1 parity across all core ephemeris tools |
-| **Web Platform** | [erux.ai](https://erux.ai) | Full visual interactive wheels, multi-varga divisional charts (D1–D60), transits |
+| **Remote MCP Server** | `https://api.erux.ai/mcp` | Production Streamable HTTP endpoint for IDEs, AI assistants, and MCP SDKs |
+| **Google Gemini** | [Open Gemini Connected Apps](https://gemini.google.com/customize/connectors) | Click **+ Custom**, paste `https://api.erux.ai/mcp`, set Authentication to **None** |
+| **ChatGPT** | [Open ChatGPT Plugins](https://chatgpt.com/plugins) | Click **Add** (top-right), paste `https://api.erux.ai/mcp` into **Server URL**, set Auth to **No Auth**, and click **Create as a plugin** |
+| **Claude.ai Web** | [Open Claude.ai Connectors](https://claude.ai/settings/connectors) | Click **+** -> **Add custom connector**, paste `https://api.erux.ai/mcp`, and click **Add** |
+| **Perplexity** | [Open Perplexity Plugins](https://www.perplexity.ai/computer/plugins) | Click **+ Add custom** -> **Import plugin from GitHub**, and paste `https://github.com/akashagl92/erux_mcp` |
+| **Developer Documentation** | [erux.ai/developers/mcp](https://erux.ai/developers/mcp) | Interactive 1-click setup guides, live tool schema inspector, and prompt playbook |
+| **Official MCP Registry** | [View on MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest) | Official Model Context Protocol registry manifest (`io.github.akashagl92/erux-astrology`) |
+| **Glama** | [View on Glama](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology) | Glama MCP Connector directory card, tool schema explorer, and client configs |
+| **MCPRush** | [View on MCPRush](https://mcprush.com/akashagl92/erux-astrology-ephemeris-engine-mcp) | Curated global MCP directory listing and client configurations |
+| **Developer Support** | [Discord `#dev-chat`](https://discord.gg/sP4sHzRjT) | Direct engineering support, bug reports, and MCP integration assistance |
+| **ERUX Web Engine** | [erux.ai](https://erux.ai) | Interactive natal, transit, and divisional (D1–D60) chart viewer for `chart_ui_url` outputs |
 
 ---
 
 ## Quickstart: Adding to Your MCP Client
 
-ERUX runs as a **remote Streamable HTTP (SSE) server**. No local package installation, `pip install`, or `npx` compilation is required.
+ERUX runs as a **remote Streamable HTTP (SSE) server** at `https://api.erux.ai/mcp`. No local package installation, `pip install`, or `npx` compilation is required.
 
-### 1. Claude Desktop
-Add this to your `claude_desktop_config.json`:
+### 1. Google Gemini (Web & Mobile)
+1. Open **[Gemini Connected Apps](https://gemini.google.com/customize/connectors)** and click **+ Custom** in the top-right corner.
+2. Paste `https://api.erux.ai/mcp`, name it **ERUX Astrology** with Authentication set to **None**, and click **Save**.
 
+---
+
+### 2. ChatGPT (Custom MCP Plugin)
+1. Open **[ChatGPT Plugins](https://chatgpt.com/plugins)** and click **Add** in the top-right corner to open **Add custom MCP server**.
+2. Set **Name** to **ERUX Astrology**, paste `https://api.erux.ai/mcp` into **Connection (Server URL)**, and change **Authentication** from `OAuth` to **No Auth**.
+3. Check **I understand and want to continue** and click **Create as a plugin**.
+
+---
+
+### 3. Claude.ai (Web & Mobile) & Claude Desktop
+
+**Claude.ai Web & Mobile:**
+1. Open **[Claude.ai Connectors](https://claude.ai/settings/connectors)** (or **Customize -> Connectors**).
+2. Click **+** -> **Add custom connector**, paste `https://api.erux.ai/mcp`, name it **ERUX Astrology**, and click **Add**.
+
+**Claude Desktop (`claude_desktop_config.json`):**
 * **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
 * **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
 
@@ -79,8 +96,24 @@ Add this to your `claude_desktop_config.json`:
 
 ---
 
-### 2. Cursor IDE
-Add to `.cursor/mcp.json` (or via Cursor Settings > Features > MCP):
+### 4. Perplexity (1-Click GitHub Plugin Import)
+1. Open **[Perplexity Plugins](https://www.perplexity.ai/computer/plugins)** and click **+ Add custom** in the top-right corner.
+2. Select **Import plugin from GitHub** and paste `https://github.com/akashagl92/erux_mcp`.
+3. Perplexity automatically imports `plugin.json`, the remote HTTP `mcp.json` (`https://api.erux.ai/mcp`), and the `erux-astrology` skill bundle.
+
+---
+
+### 5. Claude Code CLI (Direct Vendor HTTP)
+Register ERUX directly in Claude Code with zero third-party proxy dependencies:
+
+```bash
+claude mcp add --transport http erux https://api.erux.ai/mcp
+```
+
+---
+
+### 6. Cursor & VS Code
+Add to `.cursor/mcp.json` (Cursor Settings > Features > MCP) or `.vscode/mcp.json`:
 
 ```json
 {
@@ -91,10 +124,11 @@ Add to `.cursor/mcp.json` (or via Cursor Settings > Features > MCP):
   }
 }
 ```
+*(1-click IDE deep links for Cursor and VS Code are also available on [erux.ai/developers/mcp](https://erux.ai/developers/mcp).)*
 
 ---
 
-### 3. Windsurf (Codeium)
+### 7. Windsurf (Codeium)
 Add to your `mcp_config.json`:
 
 ```json
@@ -109,7 +143,7 @@ Add to your `mcp_config.json`:
 
 ---
 
-### 4. Open-WebUI & LibreChat
+### 8. Open-WebUI & LibreChat
 Navigate to **Admin Panel > Settings > Tools / MCP** and register the remote SSE endpoint:
 - **Server Name**: `erux-astrology`
 - **Server URL**: `https://api.erux.ai/mcp`
@@ -117,30 +151,22 @@ Navigate to **Admin Panel > Settings > Tools / MCP** and register the remote SSE
 
 ---
 
-### 5. Claude Code CLI (Direct Vendor HTTP)
-Register ERUX directly in Claude Code with zero third-party proxy dependencies:
-
-```bash
-claude mcp add --transport http erux https://api.erux.ai/mcp
-```
-
----
-
-### 6. Python / LangChain / CrewAI Agents
+### 9. Python / LangChain / CrewAI Agents
 
 ```python
-from mcp import ClientSession
-from mcp.client.sse import sse_client
+import asyncio
+from mcp.client.session import ClientSession
+from mcp.client.streamable_http import streamablehttp_client
 
 async def run_astrology_agent():
-    async with sse_client("https://api.erux.ai/mcp") as (read, write):
+    async with streamablehttp_client("https://api.erux.ai/mcp") as (read, write, _):
         async with ClientSession(read, write) as session:
             await session.initialize()
-            
+
             # List available tools
             tools = await session.list_tools()
             print([tool.name for tool in tools.tools])
-            
+
             # Calculate birth chart
             result = await session.call_tool("calculate_chart", {
                 "date": "1992-10-14",
@@ -149,6 +175,8 @@ async def run_astrology_agent():
                 "system": "hybrid"
             })
             print(result)
+
+asyncio.run(run_astrology_agent())
 ```
 
 ---
@@ -198,17 +226,21 @@ ERUX exposes 6 deterministic tools to the host model:
 ### 5. `ask_astrology_guidance`
 *Contextual life pillar synthesis grounded in house significations and Karakas.*
 - **Arguments**:
-  - `prompt` (*string*): The user's life question (e.g. career pivot, relocation timing).
-  - `birth_date` (*string*): Natal birth date.
-  - `birth_city` (*string*): Natal birth city.
-- **Outputs**: Grounded astrological framework guidance with relevant house and Karaka analysis.
+  - `question` (*string*): The user's life question (e.g. career pivot, relocation timing).
+  - `date` (*optional string*, YYYY-MM-DD): Natal birth date for personalized house and Dasha evaluation.
+  - `time` (*optional string*, HH:MM, default `'12:00'`): Natal birth time.
+  - `city` (*optional string*): Natal birth city for personalized chart grounding.
+- **Outputs**: Grounded astrological framework guidance with relevant house, active Dasha, and Karaka analysis.
 
 ### 6. `get_interpretation`
 *Comprehensive deep-dive analysis across canonical life pillars.*
 - **Arguments**:
-  - `pillar` (*string*): `'career'`, `'love'`, `'wealth'`, `'health'`, or `'spirituality'`.
-  - `date` (*string*): Natal birth date.
+  - `topic` (*optional string*, default `'career_and_vocation'`): Canonical life pillar topic (e.g. `'career_and_vocation'`, `'love_and_relationships'`, `'wealth_and_finances'`, `'health_and_vitality'`).
+  - `date` (*string*, YYYY-MM-DD): Natal birth date.
+  - `time` (*optional string*, HH:MM, default `'12:00'`): Natal birth time.
   - `city` (*string*): Natal birth city.
+  - `current_city` (*optional string*): Relocated city for topocentric transit context.
+  - `system` (*optional string*, default `'hybrid'`): `'hybrid'`, `'vedic'`, or `'western'`.
 - **Outputs**: Detailed analysis combining natal placements, dasha cycles, and transit influences.
 
 ---
@@ -236,11 +268,13 @@ Ask your MCP-connected model:
 
 ## Resources & Links
 
-- **Web Application**: [https://erux.ai](https://erux.ai)
+- **Remote MCP Endpoint**: `https://api.erux.ai/mcp`
 - **Developer MCP Documentation**: [https://erux.ai/developers/mcp](https://erux.ai/developers/mcp)
-- **Discord Bot**: [Invite Bot](https://discord.com/oauth2/authorize?client_id=1532467179491164183)
-- **Community Discord**: [Join Community](https://discord.gg/cykwmxQ3K)
-- **Official MCP Registry**: [Registry Link](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
+- **Official MCP Registry**: [Registry Manifest](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
+- **Glama Directory**: [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology)
+- **MCPRush Directory**: [MCPRush Listing](https://mcprush.com/akashagl92/erux-astrology-ephemeris-engine-mcp)
+- **Developer Support (`#dev-chat`)**: [Join Discord `#dev-chat`](https://discord.gg/sP4sHzRjT)
+- **ERUX Web Platform**: [https://erux.ai](https://erux.ai)
 
 ---
 

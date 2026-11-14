@@ -3,7 +3,7 @@
   "name": "io.github.akashagl92/erux-astrology",
   "title": "ERUX Astrology & Ephemeris Engine",
   "description": "Ephemeris natal & mundane charts, Vimshottari Dasha, transit horoscopes, Horas, and Vedic yogas.",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "websiteUrl": "https://erux.ai/developers/mcp",
   "repository": {
     "url": "https://github.com/akashagl92/erux_mcp",

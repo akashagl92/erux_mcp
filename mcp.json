@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "erux-astrology": {
+      "type": "http",
+      "url": "https://api.erux.ai/mcp"
+    }
+  }
+}
