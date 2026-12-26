@@ -193,7 +193,7 @@ ERUX exposes 8 deterministic tools to the host model (zero server-side LLM infer
   - `city` (*string*): City of birth or founding.
   - `country` (*optional string*): Country to disambiguate city name.
   - `system` (*optional string*): `'hybrid'` (default), `'vedic'`, or `'western'`.
-- **Outputs**: Exact planetary longitudes, retrogrades, nakshatras, house cusps, active Dasha cycle, and interactive `chart_ui_url`.
+- **Outputs**: Exact planetary longitudes, retrogrades, nakshatras, house cusps, priority-ranked natal aspects (`priority_rank`), Pareto-pruned `ranked_discovery_anchors` (Tier A/B/C only, Tier D excluded, IP-shielded), active Dasha cycle, and interactive `chart_ui_url`.
 
 ### 2. `get_horoscope`
 *Generates transit horoscopes, daily 24-Hora planetary hours, and transit aspect predictions.*
@@ -241,7 +241,7 @@ ERUX exposes 8 deterministic tools to the host model (zero server-side LLM infer
   - `city` (*string*): Natal birth city.
   - `current_city` (*optional string*): Relocated city for topocentric transit context.
   - `system` (*optional string*, default `'hybrid'`): `'hybrid'`, `'vedic'`, or `'western'`.
-- **Outputs**: Detailed analysis combining natal placements, dasha cycles, and transit influences.
+- **Outputs**: Detailed analysis combining natal placements, Pareto-pruned `ranked_discovery_anchors` (Tier A/B/C only, Tier D excluded, IP-shielded), dasha cycles, and transit influences.
 
 ### 7. `calculate_synastry`
 *Deterministic dual-zodiac synastry, cross-chart aspects, house overlays, multi-bond calibrated P1–P4 scores, and optional romantic 36-Guna Ashtakoota & Manglik audit.*
@@ -261,9 +261,11 @@ ERUX exposes 8 deterministic tools to the host model (zero server-side LLM infer
 
 ---
 
-## Birth-Time Transparency & Rectification
+## Input Normalization & Birth-Time Transparency
 
-When a personal query omits birth time, ERUX defaults to `12:00` (Solar Noon) and returns `birth_time_confirmation` detailing precision compromises (Ascendant/house cusps shifting ~1 sign/2h, Moon Nakshatra/Ashtakoota/Tara Bala/Dasha boundaries shifting ~0.55°/hr, and D9/D10/D12 Vargas) alongside a pre-filled `rectification_url` linking to the free [ERUX Birth Time Rectification Calculator](https://erux.ai/birth-time-rectification) (Tier C classical estimate; official hospital/civil birth records remain the gold standard).
+All personal tools automatically normalize common date and time inputs — including ISO timestamps (e.g. `1992-03-26T11:24:00Z`), written month names (e.g. `March 26, 1992`), unambiguous `DD/MM/YYYY` or `MM/DD/YYYY` dates, 12-hour `AM/PM` times, trailing `:SS` / timezone suffixes, and comma-separated city strings (e.g. `Dallas, Texas, USA`). Ambiguous numeric dates (both values ≤ 12) are intentionally not swapped.
+
+When a personal query omits birth time (or supplies `"unknown"` / `"noon"`), ERUX defaults to `12:00` (Solar Noon) and returns `birth_time_confirmation` detailing precision compromises (Ascendant/house cusps shifting ~1 sign/2h, Moon Nakshatra/Ashtakoota/Tara Bala/Dasha boundaries shifting ~0.55°/hr, and D9/D10/D12 Vargas) alongside a pre-filled `rectification_url` linking to the free [ERUX Birth Time Rectification Calculator](https://erux.ai/birth-time-rectification) (Tier C classical estimate; official hospital/civil birth records remain the gold standard).
 
 ---
 
