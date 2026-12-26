@@ -4,7 +4,7 @@
 [![Glama](https://img.shields.io/badge/Glama-MCP%20Connector-10b981)](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.akashagl92%2Ferux--astrology-blue?logo=github)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20SSE-success)](#quickstart-adding-to-your-mcp-client)
-[![Version](https://img.shields.io/badge/Version-2.0.3-brightgreen)](#)
+[![Version](https://img.shields.io/badge/Version-2.1.0-brightgreen)](#)
 [![Discord](https://img.shields.io/badge/Discord-%23dev--chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/sP4sHzRjT)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -183,7 +183,7 @@ asyncio.run(run_astrology_agent())
 
 ## Tool Catalog
 
-ERUX exposes 6 deterministic tools to the host model:
+ERUX exposes 8 deterministic tools to the host model (zero server-side LLM inference, with `ResearchEvidenceStore` Tier A/B/C epistemic provenance):
 
 ### 1. `calculate_chart`
 *Calculates personal birth charts or national mundane charts.*
@@ -243,6 +243,28 @@ ERUX exposes 6 deterministic tools to the host model:
   - `system` (*optional string*, default `'hybrid'`): `'hybrid'`, `'vedic'`, or `'western'`.
 - **Outputs**: Detailed analysis combining natal placements, dasha cycles, and transit influences.
 
+### 7. `calculate_synastry`
+*Deterministic dual-zodiac synastry, cross-chart aspects, house overlays, multi-bond calibrated P1–P4 scores, and optional romantic 36-Guna Ashtakoota & Manglik audit.*
+- **Arguments**:
+  - `person_a_date`, `person_a_city`, `person_b_date`, `person_b_city` (*required strings*): Birth dates (YYYY-MM-DD) and cities.
+  - `person_a_time`, `person_b_time` (*optional strings*, default `'12:00'`): 24-hour birth times.
+  - `system` (*optional string*, default `'hybrid'`): `'hybrid'`, `'vedic'`, or `'western'`.
+  - `relationship_category` (*optional string*): `'romantic'`, `'cofounder'`, `'parent_child'`, `'sibling'`, `'family_inlaw'`, or `'friendship'`. Omit for neutral non-marital interpersonal mode.
+  - `include_dashas` (*optional boolean*, default `true`): Attach each person's active Vimshottari MD/AD/PD summary.
+- **Outputs**: Tropical & Sidereal cross-aspects, Whole-Sign house overlays, Lunar Temperament & Bidirectional Tara Bala, optional 36-Guna Ashtakoota / multi-bond scores (explicitly tagged Tier C / `prior_retained`), and Tier B/C individual research anchors.
+
+### 8. `compare_zodiac_systems`
+*Exact deterministic Tropical (Western) vs. Sidereal (Vedic Lahiri Chitrapaksha) shift table.*
+- **Arguments**:
+  - `date` (*string*, YYYY-MM-DD), `city` (*string*), `time` (*optional string*, default `'12:00'`), `country` (*optional string*).
+- **Outputs**: Birth-epoch Lahiri ayanamsha, 13-body Tropical vs. Sidereal comparison table, Big Three shift flags, and Moon Nakshatra/Pada.
+
+---
+
+## Birth-Time Transparency & Rectification
+
+When a personal query omits birth time, ERUX defaults to `12:00` (Solar Noon) and returns `birth_time_confirmation` detailing precision compromises (Ascendant/house cusps shifting ~1 sign/2h, Moon Nakshatra/Ashtakoota/Tara Bala/Dasha boundaries shifting ~0.55°/hr, and D9/D10/D12 Vargas) alongside a pre-filled `rectification_url` linking to the free [ERUX Birth Time Rectification Calculator](https://erux.ai/birth-time-rectification) (Tier C classical estimate; official hospital/civil birth records remain the gold standard).
+
 ---
 
 ## Example Prompts
@@ -251,6 +273,8 @@ Ask your MCP-connected model:
 
 - "What is my current Vimshottari Mahadasha and Antardasha? Born October 14, 1992 at 2:30 PM in Austin, Texas."
 - "Show my complete birth chart wheel and calculate my Vedic yogas."
+- "Compare romantic synastry and 36-Guna Ashtakoota matching between 1990-07-12 19:20 Austin and 1994-06-15 10:30 Mumbai."
+- "Compare my Western Tropical vs. Vedic Sidereal (Lahiri) placements for 1992-03-26 11:24 in Rairangpur, India."
 - "What are the best astronomical Horas for business negotiations today in London?"
 - "Calculate the national mundane chart for France and summarize its key planetary placements."
 - "I am planning a career transition next month. Based on my natal placements, what planetary transits are active?"
