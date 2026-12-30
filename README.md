@@ -4,7 +4,7 @@
 [![Glama](https://img.shields.io/badge/Glama-MCP%20Connector-10b981)](https://glama.ai/mcp/connectors/io.github.akashagl92/erux-astrology)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.akashagl92%2Ferux--astrology-blue?logo=github)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.akashagl92%2Ferux-astrology/versions/latest)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP%20SSE-success)](#quickstart-adding-to-your-mcp-client)
-[![Version](https://img.shields.io/badge/Version-2.1.0-brightgreen)](#)
+[![Version](https://img.shields.io/badge/Version-2.1.1-brightgreen)](#)
 [![Discord](https://img.shields.io/badge/Discord-%23dev--chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/sP4sHzRjT)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -17,10 +17,13 @@ Connect **Google Gemini**, **ChatGPT**, **Claude.ai**, **Perplexity**, **Claude 
 ## Key Capabilities
 
 - **High-Precision Ephemeris Calculations**: Sub-arcsecond planetary coordinates for Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu, Uranus, Neptune, Pluto, and Chiron.
-- **Hybrid Insight Model (Dual-Zodiac Decoupling)**: Simultaneously evaluates Western Tropical Placidus (psychological and temperamental wiring) alongside Vedic Sidereal Lahiri (karmic timing and Dasha epochs).
-- **120-Year Parashara Vimshottari Timeline**: Multi-level Mahadasha, Antardasha, and Pratyantardasha hierarchy with exact date boundaries down to the hour.
+- **Hybrid Insight Model (Dual-Zodiac Decoupling)**: Simultaneously evaluates Western Tropical (psychological and temperamental wiring) alongside Vedic Sidereal Lahiri (karmic timing and Dasha epochs) with explicit `coordinate_system` labels and zero mixed sign/Nakshatra objects.
+- **Dual-Zodiac Synastry & Kundli Matching (Romantic & Non-Romantic)**: Deterministic Tropical + Sidereal cross-aspects, house overlays, Bidirectional Tara Bala, calibrated multi-bond compatibility across 6 relationship categories (`romantic`, `cofounder`, `parent_child`, `sibling`, `family_inlaw`, `friendship`, plus neutral non-marital default), and optional romantic 36-Guna Ashtakoota & Manglik audit (`Tier C` / `prior_retained`, zero LLM inference).
+- **Tropical vs. Sidereal Ayanamsha Diff**: Exact birth-epoch Lahiri Chitrapaksha precession sign-shift table across all 13 bodies and angles, shifted Big Three flags, and Moon Nakshatra/Pada.
+- **120-Year Parashara Vimshottari Timeline**: Unified Mahadasha, Antardasha, and Pratyantardasha hierarchy with identical cumulative-offset date boundaries across `calculate_chart` and `calculate_dasha`.
 - **Real-Time Transit Horoscopes**: Continuous tracking of planetary transits against natal chart cusps with structured transit aspect predictions.
-- **Topocentric 24-Hora & Muhurta Engine**: Dynamic planetary hours (Horas) tied to local solar sunrise and sunset, plus Rahu Kaal, Yamaganda, Gulika, and Abhijit Muhurta.
+- **Conflict-Free Topocentric 24-Hora & Muhurta Engine**: Dynamic planetary hours (Horas) tied to local solar sunrise and sunset, plus Rahu Kaal conflict exclusion (`rahu_kaal_conflict_free`), clock-hour phase labels, chronologically sorted `executive_day_plan`, and Abhijit/Brahma Muhurtas.
+- **Sidereal Divisional Placements (`D6` / `D9` / `D10`)**: Canonical Parashari Shashtamsha, Navamsha, and Dashamsha tables seeded strictly from Sidereal Lahiri positions (`varga_placement_table` in `get_interpretation`).
 - **Classical Vedic Yoga Detection**: Algorithmic identification of Raja, Dhana, Pancha Mahapurusha, and Gaja Kesari yogas with planetary trigger explanations.
 - **Interactive Visual Wheel Generation**: Tools automatically return interactive visual chart wheel URLs (`https://erux.ai/chart?id=...`) and rendered PNG previews.
 

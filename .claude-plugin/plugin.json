@@ -1,7 +1,7 @@
 {
   "name": "erux-astrology",
-  "version": "2.1.0",
-  "description": "High-precision astronomical ephemeris, Dual-Zodiac natal and mundane charts, 120-year Vimshottari Dasha timelines, daily transit Horas, and classical Vedic yogas.",
+  "version": "2.1.1",
+  "description": "High-precision astronomical ephemeris, Dual-Zodiac natal and mundane charts, romantic Kundli matching (36-Guna Ashtakoota) and non-romantic multi-bond synastry, Sidereal vs. Tropical diffs, 120-year Vimshottari Dasha timelines, conflict-free daily transit Horas, and classical Vedic yogas.",
   "author": {
     "name": "ERUX",
     "url": "https://erux.ai"
